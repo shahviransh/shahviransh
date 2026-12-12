@@ -131,7 +131,7 @@ export const experience: ExperienceEntry[] = [
     kind: "Leadership",
     hash: "4b91f0d",
     bullets: [
-      "Took 2nd in Toronto and 3rd in Canada at CyberSci Regional Finals 2025 with MacHackers. Also played Advent of Cyber and CyberStart Canada.",
+      "Took 2nd in Toronto and 3rd in Canada at CyberSci Regional Finals 2025 with MacHackers.",
       "Rebuild attack chains from PCAPs, memory images and file metadata with Wireshark, tcpdump and CyberChef.",
       "Crack weak hashes with John the Ripper and replay password spraying with Hydra to see what it looks like in the logs.",
     ],
@@ -486,7 +486,7 @@ export const securityPractice = [
 
 export const competitions = [
   { name: "CyberSci Regional Finals", result: "2nd in Toronto, 3rd in Canada", year: "2025" },
-  { name: "Advent of Cyber", result: "Completed", year: "2024 & 2025" },
+  { name: "Advent of Cyber", result: "Completed", year: "2024, 2025, & 2026" },
   { name: "CyberStart Canada", result: "Competed", year: "2025" },
 ];
 
